@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linux Commands Cheat Sheet</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #000000, #1a1a1a, #333333);
+      color: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      color: #00ff99;
+      text-align: center;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #00ff99;
+    }
+    .command-box {
+      background: #111;
+      border-left: 6px solid #00ff99;
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.6);
+      transition: transform 0.2s;
+    }
+    .command-box:hover {
+      transform: scale(1.03);
+      background: #222;
+    }
+    .command-box h2 {
+      margin-top: 0;
+      color: #00ff99;
+    }
+    .command-box code {
+      background: #333;
+      color: #00ff99;
+      padding: 3px 6px;
+      border-radius: 4px;
+      font-family: Consolas, monospace;
+    }
+    .btn {
+      display: inline-block;
+      background: #00ff99;
+      color: black;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #00cc77;
+    }
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 14px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🐧 Linux Commands (Basic → Advanced)</h1>
+
+  <div class="command-box">
+    <h2>Basic Navigation</h2>
+    <p><code>pwd</code> → Show current directory</p>
+    <p><code>ls</code> → List files</p>
+    <p><code>cd /path</code> → Change directory</p>
+  </div>
+
+  <div class="command-box">
+    <h2>File Operations</h2>
+    <p><code>touch file.txt</code> → Create file</p>
+    <p><code>cp file1 file2</code> → Copy file</p>
+    <p><code>mv old.txt new.txt</code> → Rename/move file</p>
+    <p><code>rm file.txt</code> → Delete file</p>
+  </div>
+
+  <div class="command-box">
+    <h2>Permissions</h2>
+    <p><code>chmod 755 script.sh</code> → Change permissions</p>
+    <p><code>chown user file.txt</code> → Change ownership</p>
+  </div>
+
+  <div class="command-box">
+    <h2>Process Management</h2>
+    <p><code>ps aux</code> → Show processes</p>
+    <p><code>kill -9 PID</code> → Kill process</p>
+    <p><code>top</code> → Live process monitor</p>
+  </div>
+
+  <div class="command-box">
+    <h2>Networking</h2>
+    <p><code>ping google.com</code> → Test connectivity</p>
+    <p><code>ifconfig</code> → Show network interfaces</p>
+    <p><code>netstat -tulnp</code> → Show active ports</p>
+  </div>
+
+  <div class="command-box">
+    <h2>Advanced</h2>
+    <p><code>grep "text" file.txt</code> → Search inside files</p>
+    <p><code>find / -name file.txt</code> → Find file</p>
+    <p><code>tar -czvf archive.tar.gz folder/</code> → Compress folder</p>
+    <p><code>ssh user@host</code> → Remote login</p>
+    <p><code>scp file.txt user@host:/path</code> → Secure copy</p>
+  </div>
+
+  <footer>
+    ⚡ Tip: Practice these commands in a Linux terminal to master them faster!
+  </footer>
+
+</body>
+</html>

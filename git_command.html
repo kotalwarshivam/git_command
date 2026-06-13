@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Git Cheat Sheet</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #f4f4f9, #e0f7fa);
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      color: #222;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .command-box {
+      background: #fff;
+      border-left: 6px solid #007bff;
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .command-box:hover {
+      transform: scale(1.02);
+    }
+    .command-box h2 {
+      margin-top: 0;
+      color: #007bff;
+    }
+    .command-box code {
+      background: #eee;
+      padding: 3px 6px;
+      border-radius: 4px;
+      font-family: Consolas, monospace;
+    }
+    .btn {
+      display: inline-block;
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #0056b3;
+    }
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🚀 Git Commands Cheat Sheet</h1>
+
+  <div class="command-box">
+    <h2>Initialize Repository</h2>
+    <p><code>git init</code></p>
+    <p>Starts a new Git repository in your project folder.</p>
+  </div>
+
+  <div class="command-box">
+    <h2>Stage & Commit</h2>
+    <p><code>git add index.html style.css script.js</code></p>
+    <p><code>git commit -m "Initial commit"</code></p>
+    <p>Stages and commits your HTML, CSS, and JS files.</p>
+  </div>
+
+  <div class="command-box">
+    <h2>Branching</h2>
+    <p><code>git branch feature-navbar</code></p>
+    <p><code>git checkout feature-navbar</code></p>
+    <p>Create and switch between branches.</p>
+  </div>
+
+  <div class="command-box">
+    <h2>Merging</h2>
+    <p><code>git checkout main</code></p>
+    <p><code>git merge feature-navbar</code></p>
+    <p>Merge feature branch into main.</p>
+  </div>
+
+  <div class="command-box">
+    <h2>Remote Repositories</h2>
+    <p><code>git remote add origin https://github.com/username/project.git</code></p>
+    <p><code>git push -u origin main</code></p>
+    <p>Connect and push code to GitHub.</p>
+  </div>
+
+  <div class="command-box">
+    <h2>History & Logs</h2>
+    <p><code>git log</code></p>
+    <p><code>git log --oneline</code></p>
+    <p>View commit history.</p>
+  </div>
+
+  <div class="command-box">
+    <h2>Undo & Reset</h2>
+    <p><code>git reset index.html</code></p>
+    <p><code>git checkout -- style.css</code></p>
+    <p>Unstage or discard changes.</p>
+  </div>
+
+  <div class="command-box">
+    <h2>Collaboration</h2>
+    <p><code>git clone https://github.com/username/project.git</code></p>
+    <p>Clone a repository to your local machine.</p>
+    <a href="linux_command.html" class="btn">Learn More</a>
+  </div>
+
+  <footer>
+    💡 Tip: Practice these commands with a small HTML/CSS/JS project to master Git faster!
+  </footer>
+
+</body>
+</html>
